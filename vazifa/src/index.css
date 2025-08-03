@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Satoshi;
+  src: url(./assets/fonts/Satoshi/);
+  font-weight: 400;
+}
+
+
+.sidebar {
+  height: calc(100vh - 40px);
+}

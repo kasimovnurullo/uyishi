@@ -1,0 +1,13 @@
+.input-label{
+    color: antiquewhite;
+    font-weight: 700;
+    font-size: 14px;
+    /* font-family: Nunito Sans; */
+}
+
+.input{
+    border: 1px solid #ffffff7e;
+    border-radius: 14px;
+    
+}
+
